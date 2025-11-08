@@ -2730,15 +2730,5 @@ Amir Osman
 - [Pranav Ghadge] (https://github.com/pranavg21)
 - [Vipul kumar] (https://github.com/vipul264og)
 - [RAHUL] (https://github.com/Rahul2322-P)
-- [MOHAMED EMAM] (https://github.com/moemam10)
-- [Satyam Pandey](https://github.com/SatyamPandey-07)
-- Bhavik Umesh Thakkar
-- [Jayden Sullivan] (https://github.com/JaydenSullivanJS)
-- [Aryan Raj](https://github.com/Aryan3572)
-- Madhav Prakash — https://github.com/Madhav-blip
-- [Nive](https://github.com/Nivethitha27072004)
-- [Mithul Krishna]- https://github.com/MithulKRS
-- [Louis Pocheron]- https://github.com/Popoch39
-- [- Nevil J]-https://github.com/nevil2006
-- [~VEDANT~]-https://github.com/vedant1506
--[Isha Kumari]-https://github.com/IshaKumari22
+-[Satyam Pandey](https://github.com/SatyamPandey-07)
+- [Kamlesh Debnath](https://github.com/Kamlesh84)
